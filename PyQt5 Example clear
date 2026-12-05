@@ -1,0 +1,14 @@
+from PyQt5.QtCore import Qt
+from PyQt5.QtWidgets import QApplication, QWidget
+import os
+import json 
+
+
+app = QApplication([])
+
+notes_win = QWidget()
+notes_win.resize(900, 600)
+notes_win.setWindowTitle("Назва_додатка")
+
+notes_win.show()
+app.exec_()
